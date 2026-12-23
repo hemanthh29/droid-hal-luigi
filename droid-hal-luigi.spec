@@ -7,7 +7,15 @@
 %define vendor_pretty Realme
 %define device_pretty Realme 10 Pro 5G
 
-%define installable_zip 1
+%define droid_target_aarch64 1
+#define installable_zip 1 (A/B fastboot device; no hybris-updater-script)
+
+%define straggler_files \
+/bugreports\
+/cache\
+/d\
+/sdcard\
+%{nil}
 
 %include rpm/dhd/droid-hal-device.inc
 
