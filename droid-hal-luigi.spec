@@ -4,6 +4,10 @@
 %define device luigi
 %define vendor realme
 
+%define lunch_device lineage_luigi-ap2a-userdebug
+%define _smp_mflags -j6
+%define hadk_make_target XMLLINT=/usr/bin/xmllint hybris-hal
+
 %define vendor_pretty Realme
 %define device_pretty Realme 10 Pro 5G
 
